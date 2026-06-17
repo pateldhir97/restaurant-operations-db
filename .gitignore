@@ -1,0 +1,9 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# MySQL Workbench
+*.mwb.bak
+
+# Editor
+.vscode/
